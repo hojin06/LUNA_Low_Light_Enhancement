@@ -1,0 +1,10 @@
+{
+  "lambda": 0.0,
+  "map50_100subset": 0.352422,
+  "map_100subset": 0.203799,
+  "p": 0.6272,
+  "r": 0.4414,
+  "n_images": 100,
+  "ckpt": "checkpoints/loli_street_30000_stage2_best.pth",
+  "note": "Test split=3, seed=42, conf=0.25, image_size=256 (sweep λ>0 와 동일 기준)"
+}

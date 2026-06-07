@@ -1,0 +1,43 @@
+{
+  "fig1_training_psnr": {
+    "GAN": 15.1291,
+    "2-stage": 19.4975,
+    "Hybrid": 19.7210,
+    "LOL-v2": 20.8729,
+    "LoLI-30K": 20.9504
+  },
+  "fig2_psnr_vs_flops": [
+    {"model": "Zero-DCE",     "params": 79416,   "gflops": 10.3809, "psnr": 14.86, "ssim": 0.56},
+    {"model": "Zero-DCE++",   "params": 10561,   "gflops": 0.11,    "psnr": 14.86, "ssim": 0.55},
+    {"model": "SCI",          "params": 258,     "gflops": 0.0319,  "psnr": 14.78, "ssim": 0.52},
+    {"model": "EnlightenGAN", "params": 8640000, "gflops": 273.0,   "psnr": 17.48, "ssim": 0.65},
+    {"model": "FUnIE-GAN",    "params": 7020000, "gflops": 10.2,    "psnr": 17.40, "ssim": 0.66},
+    {"model": "LUNA",         "params": 205093,  "gflops": 1.8890,  "psnr": 20.95, "ssim": 0.8365}
+  ],
+  "fig3_domain_map50": {
+    "Original": 0.447154,
+    "LOL-v2": 0.281525,
+    "LoLI-5K": 0.311153,
+    "LoLI-30K": 0.346211
+  },
+  "fig4_classwise_ap50": {
+    "Original": {
+      "Bicycle": 0.557091, "Boat": 0.279147, "Bottle": 0.431703, "Bus": 0.712766,
+      "Car": 0.573236, "Cat": 0.433486, "Chair": 0.400694, "Cup": 0.329052,
+      "Dog": 0.413547, "Motorbike": 0.476363, "People": 0.629000, "Table": 0.129761
+    },
+    "LoLI-30K": {
+      "Bicycle": 0.429009, "Boat": 0.199821, "Bottle": 0.370305, "Bus": 0.630821,
+      "Car": 0.402843, "Cat": 0.324491, "Chair": 0.325549, "Cup": 0.233454,
+      "Dog": 0.272739, "Motorbike": 0.372657, "People": 0.489311, "Table": 0.103530
+    }
+  },
+  "fig5_lambda_sweep": [
+    {"lambda": 0.0,   "map50_100subset": 0.352422, "psnr": 20.9504, "ssim": 0.8365},
+    {"lambda": 0.005, "map50_100subset": 0.376920, "psnr": 17.1684, "ssim": 0.7766},
+    {"lambda": 0.01,  "map50_100subset": 0.332182, "psnr": 16.9112, "ssim": 0.7355},
+    {"lambda": 0.02,  "map50_100subset": 0.322653, "psnr": 17.1588, "ssim": 0.7371},
+    {"lambda": 0.03,  "map50_100subset": 0.356392, "psnr": 18.5975, "ssim": 0.7578},
+    {"lambda": 0.05,  "map50_100subset": 0.352228, "psnr": 18.0330, "ssim": 0.7540}
+  ]
+}
